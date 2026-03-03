@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean class="in.scalive.beans.Account" name="acc1" autowire-candidate="false">
+	    <property name="acctId" value="SV-101"/>
+	    <property name="balance" value="50000.0"/>
+	</bean>
+	<bean class="in.scalive.beans.Account" name="acc2" autowire-candidate="true">
+	    <property name="acctId" value="SV-102"/>
+	    <property name="balance" value="100000.0"/>
+	</bean>
+	<bean class="in.scalive.beans.Account" name="acc3" primary="true" >
+	    <property name="acctId" value="SV-103"/>
+	    <property name="balance" value="200000.0"/>
+	</bean>
+    <bean class="in.scalive.beans.Customer" id="custObj" autowire="byType">
+	    <property name="name" value="Rakesh"/>
+	   
+	</bean>
+</beans>
